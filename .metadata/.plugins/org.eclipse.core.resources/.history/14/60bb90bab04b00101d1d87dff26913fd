@@ -1,0 +1,5 @@
+package JavaPackage;
+
+public Interface2 implements Interface1  {
+
+}

@@ -1,0 +1,14 @@
+package JavaPackage;
+
+public class Array2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		//we can write an array in this fashion as well 
+		
+		int b[] = {1,2,3,4,5}; // definf an isnt array
+		
+		string s = {"Hello", "Gajendra"} // Defing sring type array				}
+
+}

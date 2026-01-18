@@ -1,0 +1,12 @@
+package JavaPackage;
+
+public class ExceptionHandling3 {
+	
+	public static void main(String[] args) {
+		
+		int a[] = new int[5];
+		
+		a[7] = 70;
+	}
+
+}

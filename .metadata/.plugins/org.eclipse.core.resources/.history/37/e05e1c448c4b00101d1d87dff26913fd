@@ -1,0 +1,10 @@
+package JavaPackage;
+
+public class MethodOverload1 {
+	
+	public void sun(int a , int b) {
+		System.out.println(a+b);
+
+	}
+
+}

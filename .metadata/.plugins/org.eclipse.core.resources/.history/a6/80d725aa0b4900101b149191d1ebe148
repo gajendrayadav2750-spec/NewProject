@@ -1,0 +1,17 @@
+package JavaPackage;
+
+public class Inheritence2 extends Inheritance1{
+	
+	int b = 10; // Global variable 
+
+	public static void main(String[] args) {
+		
+		Inheritence2 i2 = new Inheritence2(); 
+		
+		System.out.println(i2.b); //10
+		 
+
+	}
+
+}
+ 

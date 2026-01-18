@@ -1,0 +1,14 @@
+package JavaPackage;
+
+public class Encapsulation2 extends Encapsulation1{
+	
+	// final method
+	public void d() {
+		System.out.println("final method");
+
+	
+		
+
+	}
+
+}

@@ -1,0 +1,9 @@
+package JavaPackage;
+
+public class Constructor {
+	
+	// Default constructor
+	
+	constructor1()
+
+}

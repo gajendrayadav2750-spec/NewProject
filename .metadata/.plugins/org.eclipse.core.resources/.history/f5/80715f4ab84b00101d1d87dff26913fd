@@ -1,0 +1,18 @@
+package JavaPackage;
+
+public class TypeCastingNarrowing {
+	
+	public static void main(String[] args) {
+		
+		// Double to int conversion
+		
+		double b = 5.9;
+		int a = (int) b;
+		
+		System.out.println(b);
+		System.out.println(a);
+	}
+	
+	
+
+}

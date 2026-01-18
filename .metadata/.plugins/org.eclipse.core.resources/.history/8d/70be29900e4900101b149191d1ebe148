@@ -1,0 +1,23 @@
+package JavaPackage;
+
+public class Inheritance3 {
+	
+	int z; // global variable
+
+	public static void main(String[] args) {
+		
+		
+		public void add(int x , int y) {
+	
+		z = x + y;
+		System.out.println(z);
+		}
+		public void substract(int x, 
+				int y) {
+			
+			z = x-y;
+			System.out.println(z);
+		}
+	
+	}
+	}

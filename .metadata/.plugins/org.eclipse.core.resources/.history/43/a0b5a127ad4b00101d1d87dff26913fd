@@ -1,0 +1,5 @@
+package JavaPackage;
+
+public abstract class Abstraction1 {
+
+}

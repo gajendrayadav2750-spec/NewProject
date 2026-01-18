@@ -1,0 +1,22 @@
+package JavaPackage;
+
+public class Array2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		//we can write an array in this fashion as well 
+		
+		int b[] = {1, 2, 3, 4, 5}; // defining an int type array
+		
+		
+		String s[] = {"Hello","Gajendra"}; // Defing sring type array		
+		
+		Obejct a[] = {1,2,3,4,'s',3>5,3.6,"yadav"};  // definiing object type array
+		
+		System.out.println(a.length());
+	}
+
+}
+
+}

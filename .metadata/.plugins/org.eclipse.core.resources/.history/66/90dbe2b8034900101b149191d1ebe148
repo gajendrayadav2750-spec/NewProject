@@ -1,0 +1,19 @@
+package JavaPackage;
+
+public class Array3 {
+	
+	Static c[] = {22,2,44,5}; // Static variable
+
+	public static void main(String[] args) {
+		
+		
+		int c = c[0]; //22
+		
+		for(i = 0; i < c.length; i++); {
+			
+			if (b > c[i]);
+			
+		System.out.println();
+	}
+
+}

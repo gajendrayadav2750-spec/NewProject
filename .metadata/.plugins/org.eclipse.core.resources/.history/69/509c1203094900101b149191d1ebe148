@@ -1,0 +1,13 @@
+package JavaPackage;
+
+import java.util.ArrayList;
+
+public class ArrayList1 {
+
+	public static void main(String[] args) {
+		//creating array list 
+		
+	    ArrayList<Object> Obj = new ArrayList<Object>();
+	}
+
+}

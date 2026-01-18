@@ -1,0 +1,16 @@
+package JavaPackage;
+
+public class Array1 {
+	public static void main(String[] args) {
+		// declaring an array
+		
+		int a[] = new int[5];
+		//Print the length of an array
+		System.out.println(a.length);
+		
+		//Print the default value of an interger values
+		
+		for(int i = 0; i < = a.length; i++)
+	}
+
+}

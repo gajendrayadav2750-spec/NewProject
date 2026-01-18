@@ -1,0 +1,20 @@
+package JavaPackage;
+
+import org.openqa.slenium.WebDriver;
+import org.openqa.slenium.chrome.ChromeDriver;
+
+
+public class OpenApplication {
+
+	public static void main(String[] args) {
+		
+		System.setProperty("webdriver.chrome.driver", 
+				"C:\\Users\\Gajendra Yadav\\Downloads\\chromedriver-win64\\chromedriver-win64\\chromedriver.exe");
+		
+		WebDriver driver = new ChromeDriver();
+		
+		
+		driver.get("https:www.facebook.com");
+	}
+
+}

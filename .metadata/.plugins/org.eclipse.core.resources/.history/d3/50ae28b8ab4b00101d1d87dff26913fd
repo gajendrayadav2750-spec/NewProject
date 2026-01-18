@@ -1,0 +1,11 @@
+package JavaPackage;
+
+public final class Encapsulation2 extends Encapsulation1{
+	
+	// final method // final method cannot be over ride
+	public void d() {
+		System.out.println("final method");	
+
+	}
+
+}

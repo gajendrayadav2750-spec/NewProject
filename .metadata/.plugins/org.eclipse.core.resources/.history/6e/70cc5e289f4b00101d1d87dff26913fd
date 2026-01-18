@@ -1,0 +1,14 @@
+package JavaPackage;
+
+public class MethodOverriding2 extend MethodOverriding1{
+	
+	public void eat()
+	public static void main(String[] args) {
+		
+		MethodOverriding2 mo = new MethodOverriding2();
+		
+		
+		
+	}
+
+}

@@ -1,0 +1,17 @@
+package JavaPackage;
+
+public class Interface2 implements Interface1 {
+
+	@Override
+	public void a() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void b() {		
+		System.out.println("b method");
+		
+	}
+
+}
